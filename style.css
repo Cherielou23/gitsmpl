@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #2b0b0b; /* dark red background */
+    color: #fde8e8; /* light text */
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #7f1d1d; /* darker red */
+    color: white;
+    padding: 10px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: #fca5a5; /* light red */
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Home */
+#home img {
+    border-radius: 50%;
+    width: 150px;
+    border: 3px solid #ef4444; /* red border */
+}
+
+/* Projects */
+.project {
+    background: #7f1d1d;
+    margin: 10px auto;
+    padding: 15px;
+    width: 80%;
+    border-radius: 10px;
+    color: #fde8e8;
+}
+Write to Leian Tomas
